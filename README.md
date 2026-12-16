@@ -4,7 +4,7 @@
 
 ![](https://img.shields.io/badge/Environment-server%2c%20opt%20client-c65135)
 ![](https://img.shields.io/badge/Loader-Fabric_%2b_NeoForge-darkgreen)
-![](https://img.shields.io/badge/Supports_Versions-26.2_--_26.3-darkgreen)
+![](https://img.shields.io/badge/Supports_Versions-26.2_--_26.4-darkgreen)
 
 A Minecraft mod to allow players to "lock" an item frame by using Honeycomb on it. Waxed Item Frames cannot have items rotated or removed and will allow players to click "through" the item frame to interact with the block behind it instead of the item frame itself.
 
